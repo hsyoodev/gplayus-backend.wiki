@@ -11,6 +11,7 @@ Backend
 | <img src="https://avatars.githubusercontent.com/u/102946491?v=4" width="130" height="130" /> |
 | :---: |
 | [유호선](https://github.com/hsyoodev) |
+
 # 2. 프로젝트 소개
 ## 2.1 기획 및 주요 기능
 ## 2.2 기술 스택 및 아키텍처
