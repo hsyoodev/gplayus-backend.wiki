@@ -68,7 +68,7 @@ Backend
 ```
 ## 3.3 버전 관리
 ### 브랜치 전략
->참고 : [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/), [GitHub Flow](https://docs.github.com/ko/get-started/using-github/github-flow)
+>참고 : [GitHub Flow](https://docs.github.com/ko/get-started/using-github/github-flow)
 - `main` : 제품으로 출시될 수 있는 브랜치
 - `feature` : 버그 수정 및 기능 등을 개발하는 브랜치
   - ex) feature/#(이슈번호)
