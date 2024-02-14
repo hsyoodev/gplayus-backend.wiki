@@ -106,7 +106,7 @@ footer
 **footer**  
 >참고 : [GitHub Docs](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
 - 선택사항이며, 이슈 트래킹을 위해서 사용된다.
-- keyword : #(이슈번호), #(이슈번호) ...
+- 유형: #(이슈번호), #(이슈번호) ...
 #### 예시
 ```
 feat: 게시판 API 설계
@@ -116,5 +116,6 @@ feat: 게시판 API 설계
  - 참고 : 게시판 API 설계 링크
 
 Resolves: #123, #211
+Related to : #112
 ```
 ## 3.4 패키지 구조
