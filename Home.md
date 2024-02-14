@@ -70,11 +70,8 @@ Backend
 ### 브랜치 전략
 >참고 : [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/), [GitHub Flow](https://docs.github.com/ko/get-started/using-github/github-flow)
 - `main` : 제품으로 출시될 수 있는 브랜치
-- `develop` : 다음 출시 버전을 개발하는 브랜치
-- `feature` : 기능을 개발하는 브랜치
+- `feature` : 버그 수정 및 기능 등을 개발하는 브랜치
   - ex) feature/#(이슈번호)
-- `hotfix` : 출시 버전에서 발생한 버그를 수정하는 브랜치
-  - ex) hotfix/#(이슈번호)
 ### 커밋 메세지 컨벤션
 >참고 : [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/)
 #### 메세지 구조
