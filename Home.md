@@ -36,6 +36,10 @@ Backend
   - PR 설정
     - 템플릿 생성
     - 병합된 브랜치 자동 삭제
+### 0차 스프린트 (2024.02.12 ~ 2024.02.18)
+- 유스케이스 작성
+- 프로젝트 초기 개발환경 구축
+- 도메인 설계
 ## 3.2 이슈 템플릿 & PR 템플릿
 >참고 : [GitHub Docs](https://docs.github.com/ko/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
 ### 이슈 템플릿
