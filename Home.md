@@ -40,6 +40,10 @@ Backend
 - 유스케이스 작성
 - 프로젝트 초기 개발환경 구축
 - 도메인 설계
+  - ERD 설계
+### 2차 스프린트 (2024.02.19 ~ 2024.02.25)
+- 깃 서브모듈 적용
+- IntelliJ, Nginx, MySQL 개발환경 구축
 ## 3.2 이슈 템플릿 & PR 템플릿
 >참고 : [GitHub Docs](https://docs.github.com/ko/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
 ### 이슈 템플릿
