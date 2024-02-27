@@ -17,6 +17,16 @@ Backend
 ## 2.2 기술 스택 및 아키텍처
 ## 2.3 ERD
 ## 2.4 API 명세서
+회원
+| Method | URL | Description |
+| :---: | :---: | :---: |
+| GET | - | -
+
+앱
+| Method | URL | Description |
+| :---: | :---: | :---: |
+| GET | - | -
+
 
 # 3. 협업 및 컨벤션
 ## 3.1 스프린트
