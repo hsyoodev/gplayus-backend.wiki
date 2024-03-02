@@ -60,6 +60,7 @@ Backend
   - 테스트
 - API 명세서 작성
 - 구글 로그인 구현
+- 프로젝트 초기 배포환경 구축
 ## 3.2 이슈 템플릿 & PR 템플릿
 >참고 : [GitHub Docs](https://docs.github.com/ko/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
 ### 이슈 템플릿
