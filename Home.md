@@ -72,7 +72,7 @@ Backend
    - JWT 발급 및 검증
 4. 프로젝트 배포환경 구축 (1)
    - AWS EC2
-     - Docker(Nginx, Certbot SSL)
+     - Docker(Nginx, Certbot)
    - AWS RDS
 ### 4차 스프린트 (2024.03.04 ~ 2024.03.10)
 1. API 구현
@@ -86,7 +86,7 @@ Backend
      - 앱 테스터 지원
      - 앱 테스터 등록
 2. 프로젝트 배포환경 구축 (2)
-   - 
+   - Docker(Spring Boot)
 ## 3.2 이슈 템플릿 & PR 템플릿
 >참고 : [GitHub Docs](https://docs.github.com/ko/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
 ### 이슈 템플릿
