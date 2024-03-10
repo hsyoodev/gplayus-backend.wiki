@@ -70,14 +70,23 @@ Backend
 3. 구글 로그인 구현 (1)
    - OAuth 2.0
    - JWT 발급 및 검증
-4. 프로젝트 초기 배포환경 구축
+4. 프로젝트 배포환경 구축 (1)
    - AWS EC2
      - Docker(Nginx, Certbot SSL)
    - AWS RDS
 ### 4차 스프린트 (2024.03.04 ~ 2024.03.10)
-- API 구현
-  - 회원 
-- 프로젝트 배포환경 구축
+1. API 구현
+   - 회원 API
+     - 회원 구글 로그인 페이지 리다이렉트
+     - 회원이 등록한 앱 조회
+     - 회원이 테스터 지원한 앱 조회
+   - 앱 API
+     - 앱 등록, 수정, 삭제, 조회
+     - 앱 상세정보 조회
+     - 앱 테스터 지원
+     - 앱 테스터 등록
+2. 프로젝트 배포환경 구축 (2)
+   - 
 ## 3.2 이슈 템플릿 & PR 템플릿
 >참고 : [GitHub Docs](https://docs.github.com/ko/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
 ### 이슈 템플릿
