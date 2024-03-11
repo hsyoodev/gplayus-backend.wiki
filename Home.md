@@ -87,6 +87,12 @@ Backend
      - 앱 테스터 등록
 2. 프로젝트 배포환경 구축 (2)
    - Docker(Spring Boot)
+### 5차 스프린트 (2024.03.11 ~ 2024.03.12)
+1. 문서 작성
+   - PPT
+   - GitHub Wiki
+   - README.md
+
 ## 3.2 이슈 템플릿 & PR 템플릿
 >참고 : [GitHub Docs](https://docs.github.com/ko/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
 ### 이슈 템플릿
