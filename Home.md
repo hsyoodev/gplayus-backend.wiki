@@ -30,19 +30,19 @@
 <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/d06688a2-5cb3-4e97-be8f-35a0a7e3d5f3" width="300" height="400" />
 
 #### 앱 등록
-- 사용자는 비공개 테스터 구인글을 등록할 수 있다.
+- 사용자는 앱을 등록하여 비공개 테스터를 모집할 수 있다.
 <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/95a69849-ce5a-449c-ad80-fc494070a04d" width="300" height="400" />
 
 #### 앱 찾기
-- 사용자는 비공개 테스터 구인글을 확인할 수 있다.
+- 사용자는 비공개 테스터를 모집하는 앱을 확인할 수 있다.
 <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/3f0d9a93-1a32-4978-a7e0-8652e1b301a4" width="300" height="400" />
 
 #### 마이앱
-- 사용자가 등록한 비공개 테스터 구인글을 상태별로 확인할 수 있다.
+- 사용자가 등록한 앱을 상태별로 확인할 수 있다.
 <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/3842d5c2-b558-4720-ba0b-ec08dcb70abc" width="300" height="400" />
 
 #### 마이테스터
-- 사용자가 지원한 비공개 테스터 구인글을 상태별로 확인할 수 있다.
+- 사용자가 비공 테스터로 지원한 앱을 상태별로 확인할 수 있다.
 <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/42af666d-6d35-48a2-be5a-627c3e838bde" width="300" height="400" />
 
 ## 2.2 기술 스택 및 아키텍처
@@ -135,7 +135,7 @@
 2. 프로젝트 배포환경 구축 (2)
    - Docker(Spring Boot)
 ### 5차 스프린트 (2024.03.11 ~ 2024.03.12)
-1. 문서 작성
+1. 프로젝트 최종 문서 작성
    - PPT
    - GitHub Wiki
    - README.md
