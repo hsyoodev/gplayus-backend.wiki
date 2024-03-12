@@ -224,7 +224,7 @@ Resolves : #123, #211
 Related to : #112
 ```
 ## 3.4 패키지 구조
-```
+```bash
 📦backend
  ┣ 📂config
  ┃ ┣ 📜AuditorAwareImpl.java
