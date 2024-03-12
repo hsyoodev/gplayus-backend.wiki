@@ -50,7 +50,7 @@
 <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/ca57a71f-3a4c-4735-b501-15ec85dc18c5" width="700" height="500" />
 
 ### 서비스 아키텍처
-<img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/7517518f-0f34-435f-bab3-618d2a230175" width="1000" height="500" />
+![image](https://github.com/hsyoodev/gplayus-backend/assets/102946491/b4b45d76-cbc2-4932-b215-908885d7d634)
 
 ## 2.3 ERD
 <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/d30e5151-3746-4524-abf9-8400d2c57d66" width="1100" height="600" />
