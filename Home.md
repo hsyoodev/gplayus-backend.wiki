@@ -26,7 +26,7 @@
 | <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/b2ff2e02-4e89-4096-a553-90d5302e7ff0" width="400" height="400" /> | <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/376cfa0c-51f3-464d-8429-42eb54aa1091" width="400" height="400" /> |
 ### 주요 기능
 #### 구글 로그인
-- 사용자는 구글 계정으로 로그인 및 회원가입을 진행
+- 사용자는 구글 계정으로 로그인 및 회원가입을 진행한다.
 <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/d06688a2-5cb3-4e97-be8f-35a0a7e3d5f3" width="300" height="400" />
 
 #### 앱 등록
