@@ -1,12 +1,12 @@
 # 1. 팀 소개
 ## 1.1 팀원
 ### 팀원 소개
-Frontend
+#### Frontend
 | <img src="https://avatars.githubusercontent.com/u/149810922?v=4" width="130" height="130" /> | <img src="https://avatars.githubusercontent.com/u/128275653?v=4" width="130" height="130" /> |
 | :---: | :---: |
 | [김지현](https://github.com/waraukuma) | [박준석](https://github.com/obuk1) |
 
-Backend
+#### Backend
 | <img src="https://avatars.githubusercontent.com/u/102946491?v=4" width="130" height="130" /> |
 | :---: |
 | [유호선](https://github.com/hsyoodev) |
@@ -16,11 +16,11 @@ Backend
 ### 배경 및 동기
 > 참고 : [새로운 개인 개발자 계정의 앱 테스트 요구사항](https://support.google.com/googleplay/android-developer/answer/14151465?hl=ko)
 
-2023년 11월 13일 이후에 구글 플레이에 가입한 개발자는 반드시 **20명의 테스터를 모집하여 비공개 테스트 20일을 진행**해야 한다.
+2023년 11월 13일 이후에 구글 플레이에 가입한 개발자는 구글 플레이에 앱을 배포하기 위해서 반드시 **20명의 테스터를 모집하여 20일동안 비공개 테스트를 진행**해야 한다.
 
 현재는 **비공개 테스터를 모집하는 플랫폼 부재**로 안드로이드 커뮤니티나 카카오톡 오픈채팅방에서 테스터를 모집해야 한다.
 
-카카오톡 오픈채팅방에 수십 개의 비공개 테스터 구인글 올라올 정도로 **비공개 테스터 구인에 대한 수요가 높다.**
+카카오톡 오픈채팅방에 수십 개의 비공개 테스터 구인 글이 올라올 정도로 **비공개 테스터 구인에 대한 수요가 높다.**
 | [안드로이드 커뮤니티](https://www.androidpub.com/) | 카카오톡 오픈채팅 |
 | :---: | :---: |
 | <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/b2ff2e02-4e89-4096-a553-90d5302e7ff0" width="400" height="400" /> | <img src="https://github.com/hsyoodev/gplayus-backend/assets/102946491/376cfa0c-51f3-464d-8429-42eb54aa1091" width="400" height="400" /> |
