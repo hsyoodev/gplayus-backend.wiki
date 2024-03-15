@@ -134,6 +134,7 @@
      - 앱 테스터 등록
 2. 프로젝트 배포환경 구축 (2)
    - Docker(Spring Boot)
+   - Docker(Nginx) Reverse Proxy
 ### 5차 스프린트 (2024.03.11 ~ 2024.03.12)
 1. 프로젝트 최종 문서 작성
    - PPT
