@@ -58,14 +58,14 @@
 
 ## 2.4 API 명세서
 ### 회원
-| Method | URL | Description |
+| Method | URI | Description |
 | :---: | :--- | :--- |
 | GET | /auth/google | 회원 구글 로그인 페이지 리다이렉트 |
 | POST | /auth/reissue| 회원 액세스/리프레시 토큰 재발급 |
 | GET | /members/apps | 회원이 등록한 앱 조회 |
 | GET | /members/testers/apps | 회원이 테스터로 지원한 앱 조회 |
 ### 앱
-| Method | URL | Description |
+| Method | URI | Description |
 | :---: | :--- | :--- |
 | POST | /apps | 앱 등록 |
 | PATCH | /apps/{appId} | 앱 수정 |
